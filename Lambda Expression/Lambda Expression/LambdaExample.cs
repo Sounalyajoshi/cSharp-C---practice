@@ -29,6 +29,7 @@ namespace Lambda_Expression
         delegate bool AgeDelegate(int age);
         delegate string BookInfo(string title);
         delegate int Area(int length, int width);
+        delegate string Hotel(string itemName);
 
         static void Main()
         {
@@ -71,6 +72,14 @@ namespace Lambda_Expression
             };
 
             Console.WriteLine(calculate(10, 5));
+
+
+           Hotel udapiHotel=  (string itemName) =>
+            {
+                return "the person order food is:" + itemName;
+            };
+            string getorder=udapiHotel("doosa");
+            Console.WriteLine(getorder);
         }
     }
 }
