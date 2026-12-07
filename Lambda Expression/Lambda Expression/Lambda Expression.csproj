@@ -33,7 +33,7 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <PropertyGroup>
-    <StartupObject>Lambda_Expression.school</StartupObject>
+    <StartupObject>Lambda_Expression.PredicateDelegate</StartupObject>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
@@ -46,7 +46,11 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="ActionDelegate.cs" />
+    <Compile Include="EmployeeSlarywithFuncExample.cs" />
+    <Compile Include="FuncDelegate.cs" />
     <Compile Include="LambdaExample.cs" />
+    <Compile Include="PredicateDelegate.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
