@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Mobile.App/Mobile.App.csproj" />
+  <Project Path="Mobile.Controller/Mobile.Controller.csproj" />
+  <Project Path="Mobile.Repos/Mobile.Repos.csproj" />
+  <Project Path="Mobile.Services/Mobile.Services.csproj" />
+</Solution>
